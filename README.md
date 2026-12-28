@@ -132,7 +132,32 @@ Irregular students search open subjects, check slots and enlist while the page c
 
 ## More about me
 
-- **AWS Cloud Club PLM:** built automations that cut the club's manual task time by 95%, and cleaned data for its machine learning projects
-- **Google Developer Groups on Campus PLM:** cloud development
-- **Cisco certificates:** Endpoint Security, Introduction to Cybersecurity, Networking Basics
-- **Dean's Lister** for 3 consecutive semesters
+### Leadership and organizations
+
+**AWS Cloud Club PLM**<br>
+Associate, AI Automation Department · Sep 2026 – Present
+- Built AI-powered automations that cut the club's manual task time by 95%
+
+**Google Developer Groups on Campus PLM**<br>
+Cloud Development Department · Sep 2026 – Present
+- Develop and deploy cloud-based solutions for chapter projects, and help members learn cloud development
+
+**AWS Cloud Club PLM**<br>
+Associate, Data Engineering Department · Oct 2025 – 2026
+- Cleaned and normalized raw data for club projects and the Data Science team's machine learning models
+
+### Education
+
+**Pamantasan ng Lungsod ng Maynila (PLM)**<br>
+BS Information Technology, College of Information Systems and Technology Management · Aug 2023 – Present
+- Dean's Lister for 3 consecutive semesters
+
+### Certifications
+
+| Certificate | Issued by | Date |
+|---|---|---|
+| Endpoint Security | Cisco | Feb 2026 |
+| Introduction to Cybersecurity | Cisco | Feb 2026 |
+| Networking Basics | Cisco | May 2025 |
+
+**Languages:** English, Filipino
