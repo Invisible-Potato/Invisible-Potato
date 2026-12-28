@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/banner-dark.png">
-  <img src="images/banner-light.png" width="100%" alt="Justine Y. Ligon. I build AI and data apps, then measure how often they're right. AI data analyst: 89.3 percent, 25 of 28 unseen questions right. e-Volley: 89.4 percent agreement with a coach on 160 technique checks.">
+  <img src="images/banner-light.png" width="100%" alt="Justine Y. Ligon. I build AI and data apps, then measure how often they're right. AI data analyst: 89.3 percent, 25 of 28 unseen questions right. e-Volley: 89.4 percent agreement with a coach on 160 technique checks. Below are screens from Colophon, e-Volley, the campus chatbot and the barangay system.">
 </picture>
 
 I'm a final-year BS Information Technology student at Pamantasan ng Lungsod ng Maynila (PLM). **I'm looking for a developer, data or AI internship in Metro Manila from January 2027 (486 hours).**
