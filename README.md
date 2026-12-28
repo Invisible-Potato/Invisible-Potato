@@ -82,7 +82,7 @@ Ask a question about a data file in plain English. Colophon writes the SQL, runs
 | **1.3 seconds** | Typical time to answer |
 
 **My role:** solo project, design to evaluation<br>
-**Built with:** TypeScript, Next.js, DuckDB, Python, Gemini
+**Built with:** TypeScript, Next.js, DuckDB, Python, Gemini · [See the code](https://github.com/Invisible-Potato/colophon)
 
 ## e-Volley: volleyball coaching from a phone camera
 
@@ -117,7 +117,7 @@ Answers student questions from the school handbook, then groups similar question
 Residents request a certificate, book a pickup time and track it with a reference number. Staff approve and complete requests on one page.
 
 **My role:** the first version of the backend and the resident home page<br>
-**Built with:** Kotlin, Spring Boot, JavaScript, HTML, CSS
+**Built with:** Kotlin, Spring Boot, JavaScript, HTML, CSS · See the code: [web version](https://github.com/Invisible-Potato/Barangay-Appointment-System), [desktop version](https://github.com/Invisible-Potato/Barangay-Document-Appointment-and-Record-System)
 
 ### PLM subject enlistment for irregular students
 
@@ -128,7 +128,7 @@ Irregular students search open subjects, check slots and enlist while the page c
 **My role:** enlistment page logic, unit-limit rules and bringing the final version together<br>
 **Built with:** PHP, Oracle SQL, JavaScript · [See the code](https://github.com/iancahilo23/PLM-Irregular-Students-Subject-Enlistment-System)
 
-<sub>Screens show demo data. Drill pictures in e-Volley are AI-generated. Code for the other projects is private, and I'm happy to walk you through it.</sub>
+<sub>Screens show demo data. Drill pictures in e-Volley are AI-generated. The code for e-Volley and the campus chatbot is private, and I'm happy to walk you through it.</sub>
 
 ## More about me
 
