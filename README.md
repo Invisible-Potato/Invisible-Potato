@@ -1,8 +1,73 @@
-<img src="images/banner.png" width="100%" alt="Justine Y. Ligon. I build AI and data apps, then measure how often they're right. AI data analyst: 89.3 percent, 25 of 28 unseen questions right. e-Volley: 89.4 percent agreement with a coach on 160 technique checks.">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/banner-dark.png">
+  <img src="images/banner-light.png" width="100%" alt="Justine Y. Ligon. I build AI and data apps, then measure how often they're right. AI data analyst: 89.3 percent, 25 of 28 unseen questions right. e-Volley: 89.4 percent agreement with a coach on 160 technique checks.">
+</picture>
 
 I'm a final-year BS Information Technology student at Pamantasan ng Lungsod ng Maynila (PLM). **I'm looking for a developer, data or AI internship in Metro Manila from January 2027 (486 hours).**
 
 [Email me](mailto:justineligon2005@gmail.com) · [LinkedIn](https://www.linkedin.com/in/justineligon) · justineligon2005@gmail.com
+
+## Skills
+
+**Languages and databases**
+
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/skills/python-dark.png"><img src="images/skills/python-light.png" height="32" alt="Python"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/skills/sql-dark.png"><img src="images/skills/sql-light.png" height="32" alt="SQL"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/skills/javascript-dark.png"><img src="images/skills/javascript-light.png" height="32" alt="JavaScript"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/skills/typescript-dark.png"><img src="images/skills/typescript-light.png" height="32" alt="TypeScript"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/skills/mysql-dark.png"><img src="images/skills/mysql-light.png" height="32" alt="MySQL"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/skills/sqlite-dark.png"><img src="images/skills/sqlite-light.png" height="32" alt="SQLite"></picture>
+</p>
+
+**AI and machine learning**
+
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/skills/pose-estimation-dark.png"><img src="images/skills/pose-estimation-light.png" height="32" alt="Pose estimation"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/skills/rag-dark.png"><img src="images/skills/rag-light.png" height="32" alt="Retrieval-augmented generation"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/skills/llm-agents-dark.png"><img src="images/skills/llm-agents-light.png" height="32" alt="LLM agents"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/skills/query-clustering-dark.png"><img src="images/skills/query-clustering-light.png" height="32" alt="Query clustering"></picture>
+</p>
+
+**Data analysis and engineering**
+
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/skills/pandas-dark.png"><img src="images/skills/pandas-light.png" height="32" alt="Pandas"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/skills/numpy-dark.png"><img src="images/skills/numpy-light.png" height="32" alt="NumPy"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/skills/scipy-dark.png"><img src="images/skills/scipy-light.png" height="32" alt="SciPy"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/skills/matplotlib-dark.png"><img src="images/skills/matplotlib-light.png" height="32" alt="Matplotlib"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/skills/power-bi-dark.png"><img src="images/skills/power-bi-light.png" height="32" alt="Power BI"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/skills/data-cleaning-dark.png"><img src="images/skills/data-cleaning-light.png" height="32" alt="Data cleaning"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/skills/data-normalization-dark.png"><img src="images/skills/data-normalization-light.png" height="32" alt="Data normalization"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/skills/ml-data-preparation-dark.png"><img src="images/skills/ml-data-preparation-light.png" height="32" alt="Data preparation for machine learning"></picture>
+</p>
+
+**Development and tools**
+
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/skills/flutter-dark.png"><img src="images/skills/flutter-light.png" height="32" alt="Flutter"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/skills/web-mobile-development-dark.png"><img src="images/skills/web-mobile-development-light.png" height="32" alt="Web and mobile app development"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/skills/git-dark.png"><img src="images/skills/git-light.png" height="32" alt="Git"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/skills/github-dark.png"><img src="images/skills/github-light.png" height="32" alt="GitHub"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/skills/vs-code-dark.png"><img src="images/skills/vs-code-light.png" height="32" alt="VS Code"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/skills/pycharm-dark.png"><img src="images/skills/pycharm-light.png" height="32" alt="PyCharm"></picture>
+</p>
+
+**Cybersecurity and networking**
+
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/skills/endpoint-security-dark.png"><img src="images/skills/endpoint-security-light.png" height="32" alt="Endpoint security"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/skills/risk-management-dark.png"><img src="images/skills/risk-management-light.png" height="32" alt="Risk management"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/skills/security-controls-dark.png"><img src="images/skills/security-controls-light.png" height="32" alt="Security controls"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/skills/network-troubleshooting-dark.png"><img src="images/skills/network-troubleshooting-light.png" height="32" alt="Network troubleshooting"></picture>
+</p>
+
+**Productivity and design**
+
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/skills/microsoft-office-dark.png"><img src="images/skills/microsoft-office-light.png" height="32" alt="Microsoft Office (Word, Excel, PowerPoint, Teams)"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/skills/canva-dark.png"><img src="images/skills/canva-light.png" height="32" alt="Canva"></picture>
+</p>
 
 ## Colophon: an AI data analyst that publishes its own accuracy
 
@@ -21,7 +86,7 @@ Ask a question about a data file in plain English. Colophon writes the SQL, runs
 
 ## e-Volley: volleyball coaching from a phone camera
 
-<img src="images/e-volley.png" width="100%" alt="Four e-Volley screens: pick a skill, see what to fix, track progress, get matched drills">
+<img src="images/e-volley.png" width="100%" alt="Four e-Volley screens: see what to fix, practice a drill, track progress, review past sessions">
 
 Record a short clip and e-Volley measures your joint angles, scores your form and picks drills for what went wrong. The video is analyzed on the phone and never uploaded.
 
